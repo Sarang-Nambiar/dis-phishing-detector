@@ -1,21 +1,40 @@
 :root {
-  --text: #fff;
-  --bg: #000;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --bg: #0f1420;
+  --surface: #1a2130;
+  --border: #2a3347;
+  --text: #e8ecf4;
+  --muted: #98a2b8;
+  --accent: #4f8ef7;
+  --danger: #f0524f;
+  --safe: #2fbf71;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
-  color-scheme: dark light;
+  color-scheme: dark;
   color: var(--text);
   background: var(--bg);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  min-height: 320px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
 }

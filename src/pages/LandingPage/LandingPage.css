@@ -1,0 +1,92 @@
+.landing {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.landing-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.landing-logo {
+  width: 40px;
+  height: 40px;
+}
+
+.landing-header h1 {
+  font-size: 17px;
+}
+
+.landing-header p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.landing-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.landing-form label {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.landing-form input {
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.landing-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.scan-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.scan-button:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.scan-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.landing-hint {
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.landing-error {
+  padding: 10px 12px;
+  border: 1px solid var(--danger);
+  border-radius: 8px;
+  color: var(--danger);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
