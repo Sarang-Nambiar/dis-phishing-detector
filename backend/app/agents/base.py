@@ -16,7 +16,6 @@ class BaseAgent:
     def __init__(self, model: str | None = None, temperature: float = 0.0):
         self.llm = ChatAnthropic(
             model=model or os.getenv("PHISHING_DETECTOR_MODEL", DEFAULT_MODEL),
-            temperature=temperature,
             max_tokens=4096,
         )
         self.executor = create_react_agent(self.llm, tools=self.tools, prompt=self.system_prompt)
