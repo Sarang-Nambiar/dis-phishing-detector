@@ -9,7 +9,4 @@ export default defineConfig({
 	build: {
 		emptyOutDir: true,
 	},
-	server: {
-		host: "0.0.0.0",
-	},
 });
