@@ -5,8 +5,7 @@ import manifest from "./manifest.json";
 
 // https://vite.dev/config/
 export default defineConfig({
-	// plugins: [react(), crx({ manifest })],
-	plugins: [react()],
+	plugins: [react(), crx({ manifest })],
 	build: {
 		emptyOutDir: true,
 	},
