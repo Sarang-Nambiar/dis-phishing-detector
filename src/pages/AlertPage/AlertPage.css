@@ -70,7 +70,7 @@
   font-size: 13px;
 }
 
-.reasoning p {
+.reasoning .markdown {
   color: var(--muted);
   font-size: 13px;
 }
@@ -88,11 +88,82 @@
   cursor: pointer;
 }
 
-.report p {
+.report .markdown {
   padding: 0 12px 12px;
   color: var(--muted);
   font-size: 12px;
-  white-space: pre-wrap;
+}
+
+/* Shared markdown rendering */
+.markdown > :first-child {
+  margin-top: 0;
+}
+
+.markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.markdown p {
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4 {
+  margin: 12px 0 6px;
+  font-size: 1em;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.markdown ul,
+.markdown ol {
+  margin: 0 0 8px;
+  padding-left: 18px;
+}
+
+.markdown li {
+  margin-bottom: 3px;
+}
+
+.markdown a {
+  color: var(--verdict, var(--text));
+  text-decoration: underline;
+}
+
+.markdown code {
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--surface);
+  font-family: var(--mono);
+  font-size: 0.9em;
+}
+
+.markdown pre {
+  margin: 0 0 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--surface);
+  overflow-x: auto;
+}
+
+.markdown pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.markdown blockquote {
+  margin: 0 0 8px;
+  padding-left: 10px;
+  border-left: 2px solid var(--border);
+  color: var(--muted);
+}
+
+.markdown strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 .back-button {

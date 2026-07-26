@@ -1,3 +1,4 @@
+import ReactMarkdown from 'react-markdown'
 import './AlertPage.css'
 
 export default function AlertPage({ result, onBack }) {
@@ -27,16 +28,22 @@ export default function AlertPage({ result, onBack }) {
 
       <section className="reasoning">
         <h2>Why</h2>
-        <p>{reasoning}</p>
+        <div className="markdown">
+          <ReactMarkdown>{reasoning}</ReactMarkdown>
+        </div>
       </section>
 
       <details className="report">
         <summary>URL analysis report</summary>
-        <p>{url_report}</p>
+        <div className="markdown">
+          <ReactMarkdown>{url_report}</ReactMarkdown>
+        </div>
       </details>
       <details className="report">
         <summary>Page content report</summary>
-        <p>{content_report}</p>
+        <div className="markdown">
+          <ReactMarkdown>{content_report}</ReactMarkdown>
+        </div>
       </details>
 
       <button className="back-button" onClick={onBack}>
